@@ -1,5 +1,5 @@
 # Define SQL Server connection and file details
-$SqlServer      = "bodsql\app01"
+$SqlServer      = "db"
 $SqlDBName      = ""
 $SqlUsername    = ""
 $SqlPassword    = ""
@@ -17,7 +17,7 @@ $SnowflakeUser      = ""
 $SnowflakeRole      = "transform"
 $SnowflakePassword  = ""
 $SnowflakeWarehouse = "compute_wh"
-$SnowflakeDatabase  = "NEEMBA"
+$SnowflakeDatabase  = "DB"
 $SnowflakeSchema    = "EQUIPEMENT"
 $SnowflakeTable     = "table_name" # 
 
